@@ -1,2 +1,3 @@
-256 agregando cosas
+Se usa code, vamos a necesitar el visual studio code para poder ejecutar
+el editor de archivos.
 
